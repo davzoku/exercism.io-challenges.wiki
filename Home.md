@@ -1,3 +1,6 @@
-Welcome to the Exercism Challenges Explained!
+# Welcome to the Exercism Challenges Explained!
+
+![](/img/coverimg.jpg)
+
 
 ...
