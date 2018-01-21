@@ -22,21 +22,21 @@
 - [03 Reverse String]()
 - [04 Isogram]()
 - [05 pangram]()
-rna-transcription
-isbn-verifier
-hamming
-word-count
-gigasecond
-bob
-run-length-encoding
-meetup
-armstrong-numbers
-rotational-cipher
-difference-of-squares
-anagram
-allergies
-series
-robot-simulator
+- [06 RNA Transcription]()
+- [07 ISBN Verifier]()
+- [08 Hamming]()
+- [09 Word Count]()
+- [10 Gigasecond]()
+- [11 Bob]()
+- [12 Run Length Encoding]()
+- [13 Meetup]()
+- [14 Armstrong Numbers]()
+- [15 Rotational Cipher]()
+- [16 Difference of Squares]()
+- [17 Anagram]()
+- [18 Allergies]()
+- [19 Series]()
+- [20 Robot Simulator]()
 
 **Ruby**
 

@@ -11,5 +11,3 @@ You may download my solutions by cloning this wiki on your machine.
 ```
 git clone https://github.com/davzoku/exercism.io-challenges.wiki.git
 ```
-
-Check out [my powershell profile](https://github.com/davzoku/dotfiles/blob/master/Microsoft.PowerShell_profile.ps1) for more posh shortcuts!

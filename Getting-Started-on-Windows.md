@@ -1,8 +1,24 @@
 # Getting Started on Windows
 
+This guide assumes you are already able to run the particular language on your machine. It will only cover steps to install the testing framework (if required), and exercism-specific steps like fetching and submitting exercises.
 
+## Helpful Tips
 
-1. Choco install the cli
+It was a minor pain to type `exercism` everytime I have to fetch/submit, so I added an alias in my powershell.
+```
+Set-Alias e exercism
+```
+To further shorten keywords like `fetch` and `submit`; you can simply use `f` and `s`. Just type `exercism` / `e` to see the list of commands
+
+With this alias, I can just type `e f javascript` and `e s hello-world.js`; saving a few keystrokes.
+
+Check out [my powershell profile](https://github.com/davzoku/dotfiles/blob/master/Microsoft.PowerShell_profile.ps1) for more posh shortcuts!
+
+## Install Exercism CLI
+
+First, you will need [Chocolatey](https://github.com/chocolatey/choco), which is a command line application installer for Windows before proceeding with this guide.
+
+1. Choco install the Exercism CLI
 ```
 choco install exercism-io-cli
 ```
@@ -34,12 +50,13 @@ exercism fetch javascript
     + [Ruby](#ruby)
     + [Rust](#rust)
 
-6. Once done, submit to exercism
+6. Once done, submit to Exercism
 ```
 exercism submit hello-world.js
 ```
-# Bash on Windows machine
-As I work with bash using “Bash on Ubuntu on Windows” from the Windows 10's Anniversary Update, I did a little workaround to make [bats](https://github.com/sstephenson/bats), the bash testing tool to work natively on my machine.
+
+## Bash on Windows
+Exercism uses [bats](https://github.com/sstephenson/bats) for bash testing. If you are using the Linux Subsystem on Windows 10 like me, the bats does not work using the default installation. The following steps is a workaround that works.
 
 1. git clone the bats repo
 ```
@@ -61,18 +78,18 @@ $ ./install.sh /usr/local
 bats hello_world_test.sh
 ```
 
-# Go
+## Go
 
 **To run Go test**
 
 + Run `go test` in the exercise directory.
 
-**To format Go code before submit**
+**To format Go code before submission (Otherwise, [Rikki](https://github.com/exercism/rikki) will pester you )**
 ```
 gofmt -w hello-world.go
 ```
 
-# Haskell
+## Haskell
 **To run hs test**
 ```
 stack test
@@ -83,7 +100,7 @@ stack test
 exercism submit src/lib.rs
 ```
 
-# Java
+## Java
 
 **To run java test**
 ```
@@ -95,7 +112,7 @@ gradle test
 exercism submit src/main/java/Greeter.java
 ```
 
-# Javascript
+## Javascript
 
 **Install testing framework**
 
@@ -111,7 +128,7 @@ npm install -g jasmine
 jasmine hello-world.spec.js
 ```
 
-# PHP
+## PHP
 
 **Install testing framework**
 
@@ -120,20 +137,20 @@ jasmine hello-world.spec.js
 composer global require phpunit/phpunit
 ```
 
-# Powershell
+## Powershell
 
 **To run ps1 test**
 
 + Run `Invoke-Pester` in the exercise directory
 
-# Python
+## Python
 
 **To run py test**
 
 + Run `python exercise_name_test.py` in the exercise directory.
 
 
-# Ruby
+## Ruby
 
 **Install testing framework**
 
@@ -147,7 +164,7 @@ gem install minitest
 ruby hello_world_test.rb
 ```
 
-# Rust
+## Rust
 **To run rs test**
 ```
 cargo test
@@ -157,13 +174,3 @@ cargo test
 ```
 exercism submit src/lib.rs
 ```
-
-# Helpful Tips
-
-It was a minor pain to type `exercism` everytime I have to fetch/submit, so I added an alias in my powershell.
-```
-Set-Alias e exercism
-```
-To further shorten keywords like `fetch` and `submit`; you can simply use `f` and `s`. Just type `exercism` / `e` to see the list of commands
-
-With this alias, I can just type `e f javascript` and `e s hello-world.js`; saving a few keystrokes.
