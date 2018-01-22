@@ -1,5 +1,5 @@
 # Hello World in Erlang
-*First Completed: 22/01/2018 *
+*First Completed: 22/01/2018*
 
 *Written on: 22/01/2018*
 

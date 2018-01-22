@@ -40,6 +40,7 @@ exercism fetch javascript
 
 5. Work on exercise; language-specific instructions using hello-world example:
     + [Bash](#bash-on-windows-machine)
+    + [Erlang](#erlang)
     + [Go](#go)
     + [Haskell](#haskell)
     + [Java](#java)
@@ -159,6 +160,12 @@ jasmine hello-world.spec.js
 ```
 composer global require phpunit/phpunit
 ```
+
+**To run php test**
+```
+phpunit hello-hello_world_test.php
+```
+
 
 ## Powershell
 
