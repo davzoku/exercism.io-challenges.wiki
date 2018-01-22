@@ -4,7 +4,7 @@
 
 **Bash**
 - [01 Hello World](https://github.com/davzoku/exercism.io-challenges/wiki/01-Hello-World-sh)
-- [02 Hamming](https://github.com/davzoku/exercism.io-challenges/wiki/02-Hamming-sh)
+- [02 Reverse String](https://github.com/davzoku/exercism.io-challenges/wiki/02-Reverse-String-sh)
 <!--
 - [03 Bob](https://github.com/davzoku/exercism.io-challenges/wiki/03-Bob-sh)
 - [04 Gigasecond](https://github.com/davzoku/exercism.io-challenges/wiki/04-Gigasecond-sh)
