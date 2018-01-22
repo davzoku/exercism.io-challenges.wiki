@@ -16,7 +16,7 @@ function from($date){
 ?>
 ```
 
-Exercise requirements:
+## Exercise requirements
   - add 10^9 seconds to a given date input
 
 ## Explanation
@@ -25,5 +25,5 @@ Exercise requirements:
  - To avoid changing the input variable, I clone the `$date` input and add a Gigasecond to it.
  - `DateInterval` takes in a string input in the form of `PT10000000000S`. This is the same as `'PT'.GIGASECOND.'S'` where `.` is a string concatenation operator, PT is Time Period and S is seconds.
 
-## Learning points:
+## Learning points
 - Using PHP's native `DateTime` class

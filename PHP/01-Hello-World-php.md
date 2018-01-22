@@ -28,4 +28,4 @@ exercism submit hello-world.php
 
 ## Learning points:
 **[echo vs return](https://stackoverflow.com/questions/9387765/what-is-the-difference-between-php-echo-and-php-return-in-plain-english)**
-  - use `return` since you want to "return" a result upon completion of the function and `echo` simply prints the result on screen.
+  - use `return` since you want to "return" a result upon completion of the function. `echo` simply prints the result on screen.
