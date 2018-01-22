@@ -42,10 +42,11 @@
 **Powershell**
 - [01 Hello World](https://github.com/davzoku/exercism.io-challenges/wiki/01-Hello-World-ps1)
 - [02 Hamming](https://github.com/davzoku/exercism.io-challenges/wiki/02-Hamming-ps1)
-
+-->
 **Python**
 - [01 Hello World](https://github.com/davzoku/exercism.io-challenges/wiki/01-Hello-World-py)
 - [02 Leap](https://github.com/davzoku/exercism.io-challenges/wiki/02-Leap-py)
+<!--
 - [03 Reverse String](https://github.com/davzoku/exercism.io-challenges/wiki/03-Reverse-String-py)
 - [04 Isogram](https://github.com/davzoku/exercism.io-challenges/wiki/04-Isogram-py)
 - [05 Pangram](https://github.com/davzoku/exercism.io-challenges/wiki/05-Pangram-py)
