@@ -12,6 +12,8 @@
 
 **Erlang**
 - [01 Hello World](https://github.com/davzoku/exercism.io-challenges/wiki/01-Hello-World-erl)
+- [02 Leap](https://github.com/davzoku/exercism.io-challenges/wiki/02-Leap-erl)
+
 <!--
 **Go**
 - [01 Hello World](https://github.com/davzoku/exercism.io-challenges/wiki/01-Hello-World-go)
