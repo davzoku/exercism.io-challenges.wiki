@@ -1,23 +1,39 @@
 **[Home](https://github.com/davzoku/exercism.io-challenges/wiki)**
 
-- [Getting Started on Windows]()
+- [Getting Started on Windows](https://github.com/davzoku/exercism.io-challenges/wiki/00-Getting-Started-on-Windows)
 
 **Bash**
+- [01 Hello World]()
+- [02 Hamming]()
+- [03 Bob]()
+- [04 Gigasecond]
+
+**Erlang**
+- [01 Hello World]()
 
 **Go**
+- [01 Hello World]()
 
 **Haskell**
+- [01 Hello World]()
 
 **Java**
+- [01 Hello World]()
 
 **Javascript**
+- [01 Hello World]()
 
 **PHP**
+- [01 Hello World](https://github.com/davzoku/exercism.io-challenges/wiki/01-Hello-World-php)
+- [02 Hamming](https://github.com/davzoku/exercism.io-challenges/wiki/02-Hamming-php)
+- [03 Gigasecond](https://github.com/davzoku/exercism.io-challenges/wiki/03-Gigasecond-php)
+- [04 Bob](https://github.com/davzoku/exercism.io-challenges/wiki/04-Bob-php)
 
 **Powershell**
+- [01 Hello World]()
 
 **Python**
-- [01 Hello World]()
+- [01 Hello World](https://github.com/davzoku/exercism.io-challenges/wiki/01-Hello-World-py)
 - [02 Leap]()
 - [03 Reverse String]()
 - [04 Isogram]()
@@ -39,5 +55,7 @@
 - [20 Robot Simulator]()
 
 **Ruby**
+- [01 Hello World]()
 
 **Rust**
+- [01 Hello World]()

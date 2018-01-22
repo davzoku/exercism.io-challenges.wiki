@@ -11,3 +11,7 @@ You may download my solutions by cloning this wiki on your machine.
 ```
 git clone https://github.com/davzoku/exercism.io-challenges.wiki.git
 ```
+
+## Note
+
+Exercism exercises evolve over time. The exercise version may differ from the ones that are newly fetched from Exercism, but it should meet the basic requirements needed for the exercise.

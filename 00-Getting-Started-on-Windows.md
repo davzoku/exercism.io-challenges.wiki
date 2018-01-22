@@ -20,7 +20,7 @@ First, you will need [Chocolatey](https://github.com/chocolatey/choco), which is
 
 1. Choco install the Exercism CLI
 ```
-choco install exercism-io-cli
+cinst exercism-io-cli
 ```
 
 2. Configure your API key from [here](http://exercism.io/account/key)
@@ -77,6 +77,29 @@ $ ./install.sh /usr/local
 ```
 bats hello_world_test.sh
 ```
+
+## Erlang
+
+**To install Erlang**
+```
+cinst erlang
+```
+
+**To install testing framework**
+```
+cinst rebar3
+```
+
+**To run erl test**
+```
+rebar3 eunit
+```
+
+**To submit**
+```
+exercism submit src/hello_world.erl
+```
+
 
 ## Go
 
