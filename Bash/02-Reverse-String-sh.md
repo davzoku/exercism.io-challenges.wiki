@@ -4,7 +4,7 @@
 *Written on: 22/01/2018*
 
 ```bash
-#!/bin/bash
+#!/usr/bin/env bash
 INPUT=$*
 echo "$INPUT" | rev
 ```
