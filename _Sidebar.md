@@ -8,7 +8,9 @@
 <!--
 - [03 Bob](https://github.com/davzoku/exercism.io-challenges/wiki/03-Bob-sh)
 - [04 Gigasecond](https://github.com/davzoku/exercism.io-challenges/wiki/04-Gigasecond-sh)
+- [05 Leap](https://github.com/davzoku/exercism.io-challenges/wiki/05-Leap-sh)
 -->
+- [06 Grains](https://github.com/davzoku/exercism.io-challenges/wiki/06-Grains-sh)
 
 **Erlang**
 - [01 Hello World](https://github.com/davzoku/exercism.io-challenges/wiki/01-Hello-World-erl)
